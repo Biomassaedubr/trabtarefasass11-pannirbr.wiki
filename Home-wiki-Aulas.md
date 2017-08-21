@@ -12,7 +12,6 @@ Info  e comunicacao
 People who join this group can see all previous messages
 ##  App  conteudo 
 
- **http://www.jb.com.br/pais/noticias/2017/07/27/movimentos-sociais-fazem-protesto-em-frente-a-casa-de-eunicio-oliveira/**
 
 
 ## App  ajua oonline urgente , deixa recordo
